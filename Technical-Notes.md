@@ -1,0 +1,1 @@
+* Custom Board spawns in at 44 wide x 26 tall (with default grid size of 2)
